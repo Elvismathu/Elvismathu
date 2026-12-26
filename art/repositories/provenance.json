@@ -1,0 +1,118 @@
+{
+  "VidaSave": {
+    "url": "https://github.com/Elvismathu/VidaSave",
+    "commit": "a5e0aa4fb0c030393efc46f3cd40c3622d62de50",
+    "visuals": [
+      {
+        "path": "art/repositories/vidasave/demo.gif",
+        "sha256": "d3140539bca5590ef8b40c29a5f63e5cc75474caee25524a4e1b1d1e430f929f",
+        "git_blob_sha": "cd725eb8f1acbc533638445be86e0556e73f7582",
+        "repo_path": "docs/screenshots/demo.gif",
+        "type": "repository asset"
+      },
+      {
+        "path": "art/repositories/vidasave/hero-dark.png",
+        "sha256": "1cbb3db5ffa68c135f08cfb698b2bc59e558c0406e5d4e43ad61d1ae6938377b",
+        "git_blob_sha": "618a1f6b10e5c8e3623b6f7b8b6c996006079b3f",
+        "repo_path": "docs/screenshots/hero-dark.png",
+        "type": "repository asset"
+      },
+      {
+        "path": "art/repositories/vidasave/hero-light.png",
+        "sha256": "ec145e05c75d5a2ad0785a064a8b97b9919b03bb35ecc01779dd722df3cefa4f",
+        "git_blob_sha": "0a08e8cdf603fc75379e64630dae808a2d39b964",
+        "repo_path": "docs/screenshots/hero-light.png",
+        "type": "repository asset"
+      },
+      {
+        "path": "art/repositories/vidasave/mobile.png",
+        "sha256": "b60db2c3749368a7c243a487c6add60913e46a98e96d6eb27596928f55a79806",
+        "git_blob_sha": "a37db0fe57b9cdae6d157a0521921e6a93f133a1",
+        "repo_path": "docs/screenshots/mobile.png",
+        "type": "repository asset"
+      },
+      {
+        "path": "art/repositories/vidasave/full-page.png",
+        "sha256": "51ae4da3134966bda1a01bac52f428a8fcc16f9a81700113ca90eda06bd47f0a",
+        "git_blob_sha": "599fad1f57537c2d524496773a3f43a6c235263d",
+        "repo_path": "docs/screenshots/full-page.png",
+        "type": "repository asset"
+      }
+    ]
+  },
+  "POS": {
+    "url": "https://github.com/Elvismathu/POS",
+    "commit": "3c1afed987c5d933753c6eff80b5225a268927c5",
+    "visuals": [
+      {
+        "path": "art/repositories/pos/pos.png",
+        "sha256": "ebb10ed4a514a9d96adffe146dbcfde0004679278f3be0f0de9aa5d03b1e6dd7",
+        "git_blob_sha": "d89cf6d542c167835a6dfa52dcc9c8aaf225eacc",
+        "repo_path": "screenshots/pos.png",
+        "type": "repository asset"
+      },
+      {
+        "path": "art/repositories/pos/analytics.png",
+        "sha256": "5f010442c53ffa09faf881523b8f987f00215c291cd2814f17459c00c5bde9f2",
+        "git_blob_sha": "d795da60d5a733f3f93fd2d8a295e8d11bc1ebaa",
+        "repo_path": "screenshots/analytics.png",
+        "type": "repository asset"
+      },
+      {
+        "path": "art/repositories/pos/night-shift.png",
+        "sha256": "6464caaf748efeb753fe92ae768d297e958ac06e7a9375ca7c7818d8b266369c",
+        "git_blob_sha": "32017a0ab63dcca9d2653f205f773d28dfbc113d",
+        "repo_path": "screenshots/night-shift.png",
+        "type": "repository asset"
+      },
+      {
+        "path": "art/repositories/pos/settings.png",
+        "sha256": "daa981e5d6829805a03f76832e94971d67460c458364a9cd19053ca2476f3cb5",
+        "git_blob_sha": "5681ad2dd55a2dc1471198442e5ae779c5b28be5",
+        "repo_path": "screenshots/settings.png",
+        "type": "repository asset"
+      },
+      {
+        "path": "art/repositories/pos/login.png",
+        "sha256": "10cc979c67e173826501716cbae5ac7d871ffd0b51b1ffa3d85cdd57ef432ef9",
+        "git_blob_sha": "7611bb072d3a84941cfe0656a0703b69bd89d876",
+        "repo_path": "screenshots/login.png",
+        "type": "repository asset"
+      }
+    ]
+  },
+  "Crown64": {
+    "url": "https://github.com/Elvismathu/Crown64",
+    "commit": "bb686c70acb25cc7f5578a4ab5fa05435e6dfa95",
+    "visuals": [
+      {
+        "path": "art/repositories/crown64/icon.png",
+        "sha256": "a92d03a8839e9260ba4867249fed5ee863373a04e6dc5546bbc06e34c23b6959",
+        "git_blob_sha": "4937685fda2f797d759e3f71549a69f16020bc55",
+        "repo_path": "assets/icon.png",
+        "type": "repository asset"
+      },
+      {
+        "path": "art/repositories/crown64/focus.png",
+        "sha256": "c10ff52966f26899c988414da3c11e0375fdbe8ee946f2088295496222faec4b",
+        "git_blob_sha": null,
+        "repo_path": null,
+        "type": "direct local capture"
+      },
+      {
+        "path": "art/repositories/crown64/game.png",
+        "sha256": "2561ed9b23cbc63afb24fbaa3a846712f2e1ba61d9fd5d9c7b2ca77ad040689f",
+        "git_blob_sha": null,
+        "repo_path": null,
+        "type": "direct local capture"
+      },
+      {
+        "path": "art/repositories/crown64/menus.png",
+        "sha256": "c05d04e48f87eaa91f7d82aaec4e592a8e7c53de8d803ee8ffd36c2fe7cdbf6d",
+        "git_blob_sha": null,
+        "repo_path": null,
+        "type": "direct local capture"
+      }
+    ]
+  }
+}

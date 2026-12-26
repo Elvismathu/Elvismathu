@@ -1,0 +1,13 @@
+# Visual provenance — 26 December 2026
+
+The public GitHub API listed four repositories belonging to Elvismathu on this date, including the Elvismathu profile repository itself. The three project repositories are VidaSave, Crown64 and POS. No other project was substituted. The current public metrics were fetched from the account, repositories and language endpoints; assets/github-snapshot.json contains the verified timestamp.
+
+| Project | Inspected main commit / visual source | Treatment |
+| --- | --- | --- |
+| VidaSave | [a5e0aa4](https://github.com/Elvismathu/VidaSave/tree/a5e0aa4fb0c030393efc46f3cd40c3622d62de50) · [docs/screenshots/demo.gif](https://github.com/Elvismathu/VidaSave/blob/a5e0aa4fb0c030393efc46f3cd40c3622d62de50/docs/screenshots/demo.gif) and [hero-dark.png](https://github.com/Elvismathu/VidaSave/blob/a5e0aa4fb0c030393efc46f3cd40c3622d62de50/docs/screenshots/hero-dark.png) | The original GIF and original dark screenshot are copied byte-for-byte. |
+| Crown64 | [bb686c7](https://github.com/Elvismathu/Crown64/tree/bb686c70acb25cc7f5578a4ab5fa05435e6dfa95) · Flet app v5.2.0 (backend/main.py, app/ui.py, original assets/pieces_studio/) | Direct screenshots of the original application launched locally, not a recreated interface. |
+| POS | [3c1afed](https://github.com/Elvismathu/POS/tree/3c1afed987c5d933753c6eff80b5225a268927c5) · [screenshots/](https://github.com/Elvismathu/POS/tree/3c1afed987c5d933753c6eff80b5225a268927c5/screenshots) | Actual counter, analytics, night-shift and settings screenshots are displayed in a looping slideshow, with no fabricated transactions. |
+
+All downloaded GitHub blobs were checked against their Git object hashes. Original source visuals are retained under art/repositories/. The animated slideshow format scales and pads the original frames without redrawing the interface, and GIF encoding reduces their color palette. The actual still images are included in their original resolution. Crown64 capture dependencies were installed in an isolated local environment; the actual app's UI was not rewritten. The repository's POS documentation describes cash plus manual M-PESA payment recording, not automatic payment settlement; no payment was made in this profile.
+
+Metadata refreshes automatically after deployment; visuals remain pinned to the inspected commits until refreshed manually. New repositories appear as linked text entries until authentic imagery is available. No private repository contents are used. The new Nairobi rooftop illustration is the approved original artwork, "Nairobi Before the City Wakes". Its looping GIF uses restrained camera motion; the depicted vehicles are part of the painted scene and are not animated separately. The still image is retained byte-for-byte.

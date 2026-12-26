@@ -1,0 +1,49 @@
+{
+  "followers": 0,
+  "following": 1,
+  "language_bytes": {
+    "Batchfile": 4321,
+    "CSS": 395443,
+    "HTML": 161654,
+    "JavaScript": 447652,
+    "Kotlin": 25896,
+    "Procfile": 87,
+    "Python": 243538,
+    "Shell": 44,
+    "TypeScript": 6565
+  },
+  "login": "Elvismathu",
+  "projects": [
+    {
+      "archived": false,
+      "description": "YOutube,INstagram and FAcebook video downloader",
+      "fork": false,
+      "language": "HTML",
+      "name": "VidaSave",
+      "pushed_at": "2026-12-19T19:53:03Z",
+      "stargazers_count": 1
+    },
+    {
+      "archived": false,
+      "description": "CHess GAme  {PYthon PUrely}",
+      "fork": false,
+      "language": "Python",
+      "name": "Crown64",
+      "pushed_at": "2026-12-24T10:56:34Z",
+      "stargazers_count": 1
+    },
+    {
+      "archived": false,
+      "description": "PHarmacy POint OF SAle SYstem",
+      "fork": false,
+      "language": "JavaScript",
+      "name": "POS",
+      "pushed_at": "2026-12-26T09:04:04Z",
+      "stargazers_count": 1
+    }
+  ],
+  "public_repos": 4,
+  "stars_received": 3,
+  "status": "verified",
+  "verified_at": "2026-12-26T19:59+00:00"
+}
