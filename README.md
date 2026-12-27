@@ -19,7 +19,7 @@ Nairobi, Kenya
 
 ## About me
 
-I'm Elvis Mathu, a Computer Science student based in Nairobi, Kenya. My background includes IT support and graphic design, and I enjoy building practical software, creating thoughtful interfaces, and automating everyday workflows.
+I'm Elvis Mathu, a Computer Science specialist based in Nairobi, Kenya. My background includes IT support and graphic design, and I enjoy building practical software, creating thoughtful interfaces, and automating everyday workflows.
 
 I build desktop and web applications and explore ways to make software more useful and accessible.
 
